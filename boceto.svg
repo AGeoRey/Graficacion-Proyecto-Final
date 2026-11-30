@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 620" font-family="serif">
+  <rect width="820" height="620" fill="#282b30"/>
+  <path d="M 0 105 Q 160 72, 320 115 T 640 98 T 820 120" fill="none" stroke="#bab3a6" stroke-width="2" opacity="0.34"/>
+  <path d="M 0 515 Q 190 482, 380 524 T 760 498 T 820 520" fill="none" stroke="#bab3a6" stroke-width="2" opacity="0.34"/>
+
+  <polygon points="410,85 575,130 665,255 655,405 550,515 390,545 235,495 155,365 170,215 265,120"
+           fill="#d6ccba" stroke="#222429" stroke-width="3.5"/>
+
+  <polygon points="410,85 575,130 410,315 265,120" fill="#babfbf" opacity="0.34"/>
+  <polygon points="575,130 665,255 655,405 410,315" fill="#bfc4b5" opacity="0.30"/>
+  <polygon points="155,365 235,495 390,545 410,315" fill="#cfbda8" opacity="0.30"/>
+
+  <g stroke="#52555c" stroke-width="1" opacity="0.22">
+    <line x1="220" y1="165" x2="610" y2="165"/>
+    <line x1="175" y1="240" x2="655" y2="240"/>
+    <line x1="165" y1="315" x2="658" y2="315"/>
+    <line x1="185" y1="390" x2="635" y2="390"/>
+    <line x1="245" y1="465" x2="565" y2="465"/>
+    <line x1="260" y1="130" x2="260" y2="495"/>
+    <line x1="335" y1="100" x2="335" y2="525"/>
+    <line x1="410" y1="88" x2="410" y2="538"/>
+    <line x1="485" y1="108" x2="485" y2="520"/>
+    <line x1="560" y1="135" x2="560" y2="490"/>
+  </g>
+  <circle cx="410" cy="315" r="56" fill="none" stroke="#222429" stroke-width="1.8" opacity="0.5"/>
+
+  <rect x="401" y="287" width="18" height="18" fill="#ebd2a6" stroke="#222429" stroke-width="2.2"/>
+  <text x="424" y="301" fill="#222429" font-size="12" font-weight="bold">Farol central</text>
+
+  <rect x="28" y="24" width="265" height="68" fill="#17181c" opacity="0.45"/>
+  <rect x="24" y="20" width="265" height="68" fill="#e3dcd0" stroke="#222429" stroke-width="2.5"/>
+  <rect x="29" y="25" width="255" height="58" fill="none" stroke="#222429" stroke-width="1"/>
+  <polygon points="46,35 55,44 46,53 37,44" fill="#c7a967" stroke="#222429" stroke-width="1.5"/>
+  <text x="64" y="49" fill="#222429" font-size="14" font-weight="bold">Sellos: 0 / 10</text>
+  <line x1="36" y1="59" x2="275" y2="59" stroke="#222429" stroke-width="1.2"/>
+  <rect x="38" y="66" width="145" height="9" fill="#598f73" stroke="#222429" stroke-width="1.2"/>
+  <text x="192" y="75" fill="#222429" font-size="13">Tinta: 65s</text>
+
+  <g stroke="#222429" stroke-width="2.2">
+    <polygon points="225,195 243,213 225,231 207,213" fill="#944a3d"/>
+    <polygon points="365,115 383,133 365,151 347,133" fill="#526659"/>
+    <polygon points="575,180 593,198 575,216 557,198" fill="#944a3d"/>
+    <polygon points="602,360 620,378 602,396 584,378" fill="#526659"/>
+    <polygon points="482,488 500,506 482,524 464,506" fill="#944a3d"/>
+    <polygon points="212,348 230,366 212,384 194,366" fill="#526659"/>
+  </g>
+
+  <path d="M 248 245 C 358 135, 480 350, 574 230" fill="none" stroke="#9e3d36" stroke-width="3.6" stroke-dasharray="8 6"/>
+  <polygon points="435,238 418,229 422,248" fill="#9e3d36" stroke="#222429" stroke-width="1.5"/>
+  <circle cx="406" cy="242" r="7" fill="#1f2024"/>
+  <circle cx="390" cy="245" r="5" fill="#1f2024"/>
+  <text x="444" y="232" fill="#222429" font-size="13" font-weight="bold">Cinta 1 (Bezier)</text>
+
+  <path d="M 272 418 Q 382 325, 466 462 T 570 358" fill="none" stroke="#3d6e75" stroke-width="3.6" stroke-dasharray="8 6"/>
+  <polygon points="478,448 461,440 465,459" fill="#3d6e75" stroke="#222429" stroke-width="1.5"/>
+  <circle cx="448" cy="442" r="7" fill="#1f2024"/>
+  <circle cx="432" cy="434" r="5" fill="#1f2024"/>
+  <text x="486" y="454" fill="#222429" font-size="13" font-weight="bold">Cinta 2 (B-spline)</text>
+
+  <g fill="#d1b06d" stroke="#222429" stroke-width="1.8">
+    <polygon points="300,354 309,363 300,372 291,363"/>
+    <polygon points="244,280 253,289 244,298 235,289"/>
+    <polygon points="325,190 334,199 325,208 316,199"/>
+    <polygon points="426,148 435,157 426,166 417,157"/>
+    <polygon points="514,210 523,219 514,228 505,219"/>
+    <polygon points="582,286 591,295 582,304 573,295"/>
+    <polygon points="538,402 547,411 538,420 529,411"/>
+    <polygon points="430,450 439,459 430,468 421,459"/>
+    <polygon points="342,482 351,491 342,500 333,491"/>
+    <polygon points="410,342 419,351 410,360 401,351"/>
+  </g>
+
+  <circle cx="264" cy="442" r="15" fill="#222429" stroke="#a18763" stroke-width="2"/>
+  <polygon points="264,427 277,448 251,448" fill="#a18763" stroke="#222429" stroke-width="1.8"/>
+  <line x1="276" y1="444" x2="298" y2="432" stroke="#9e7347" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="174" y="476" fill="#222429" font-size="13" font-weight="bold">Viajero con bokken</text>
+
+  <rect x="572" y="20" width="226" height="114" fill="#e3dcd0" stroke="#222429" stroke-width="2.2"/>
+  <circle cx="592" cy="43" r="7" fill="#a18763" stroke="#222429" stroke-width="1.8"/>
+  <text x="608" y="48" fill="#222429" font-size="12">Viajero (WASD + Shift + Espacio)</text>
+  <polygon points="592,60 599,67 592,74 585,67" fill="#d1b06d" stroke="#222429" stroke-width="1.5"/>
+  <text x="608" y="72" fill="#222429" font-size="12">10 sellos de laton</text>
+  <circle cx="592" cy="91" r="7" fill="#1f2024"/>
+  <text x="608" y="96" fill="#222429" font-size="12">2 cintas de tinta en curva</text>
+  <rect x="586" y="108" width="12" height="12" fill="#526659" stroke="#222429" stroke-width="1.5"/>
+  <text x="608" y="119" fill="#222429" font-size="12">6 arboles fractales de papel</text>
+</svg>
